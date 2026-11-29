@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "generator": "Pica",
+  "title": "nav",
+  "pages": 1,
+  "folders": 0,
+  "papers": [
+    {
+      "title": "Manip4nav",
+      "excerpt": "架构图 motion match数据->scalebfm执行 image 视频： tango数据视频 + motion match数据视频对比"
+    }
+  ]
+}
