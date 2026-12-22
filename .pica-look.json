@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "home": {
+    "title": "",
+    "theme": ""
+  },
+  "sites": {
+    "文档测试": {
+      "title": "",
+      "theme": "neon"
+    }
+  },
+  "themes": []
+}
