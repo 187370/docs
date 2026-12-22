@@ -4,12 +4,7 @@
     "title": "",
     "theme": ""
   },
-  "sites": {
-    "文档测试": {
-      "title": "",
-      "theme": "aurora"
-    }
-  },
+  "sites": {},
   "themes": [
     {
       "id": "custom-1",
