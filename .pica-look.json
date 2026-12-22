@@ -10,5 +10,14 @@
       "theme": "neon"
     }
   },
-  "themes": []
+  "themes": [
+    {
+      "id": "custom-1",
+      "name": "我的主题 1",
+      "base": "neon",
+      "background": "",
+      "accent": "",
+      "css": ""
+    }
+  ]
 }
